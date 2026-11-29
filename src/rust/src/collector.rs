@@ -62,15 +62,25 @@ pub fn seed_sample_data_if_empty(store: &FrugalityStore) {
             }
 
             // Seed inventory
-            let mut tags = HashMap::new();
-            tags.insert("ApplicationName".to_string(), "RealityChecker".to_string());
-            tags.insert("Frugality".to_string(), "true".to_string());
-            let inv = vec![
-                ResourceItem::new("arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-collector", "us-east-2", &tags, None),
-                ResourceItem::new("arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-web", "us-east-2", &tags, None),
-                ResourceItem::new("arn:aws:s3:::cloud-frugality-7a2cd1e8b354079e36f80e9389", "us-east-2", &tags, None),
-            ];
-            store.save_inventory(&inv);
+            if let Some(inv_arr) = v.get("inventory").and_then(|i| i.as_array()) {
+                let mut items = Vec::new();
+                for inv_val in inv_arr {
+                    if let Ok(item) = serde_json::from_value::<ResourceItem>(inv_val.clone()) {
+                        items.push(item);
+                    }
+                }
+                store.save_inventory(&items);
+            } else {
+                let mut tags = HashMap::new();
+                tags.insert("ApplicationName".to_string(), "RealityChecker".to_string());
+                tags.insert("Frugality".to_string(), "true".to_string());
+                let inv = vec![
+                    ResourceItem::new("arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-collector", "us-east-2", &tags, None),
+                    ResourceItem::new("arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-web", "us-east-2", &tags, None),
+                    ResourceItem::new("arn:aws:s3:::cloud-frugality-7a2cd1e8b354079e36f80e9389", "us-east-2", &tags, None),
+                ];
+                store.save_inventory(&inv);
+            }
             return;
         }
     }

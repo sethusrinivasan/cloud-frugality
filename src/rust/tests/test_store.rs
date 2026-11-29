@@ -25,7 +25,7 @@ fn test_frugality_store_lifecycle_and_analytics() {
     assert_eq!(summary.days_recorded, 30);
     assert!(summary.window_gross_usd > 0.0);
     assert_eq!(summary.window_net_usd, 0.0);
-    assert_eq!(summary.resource_count, 3);
+    assert_eq!(summary.resource_count, 92);
     assert!(!summary.top_services.is_empty());
     assert!(!summary.daily.is_empty());
 

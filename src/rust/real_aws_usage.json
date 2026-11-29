@@ -1,1 +1,2036 @@
-{"window_days": 30, "days_recorded": 30, "window_gross_usd": 53.727, "window_net_usd": 0.0, "currency": "USD", "credit": {"plan_type": "FREE", "credits_granted_usd": 200.0, "credits_remaining_usd": 128.065926, "credits_consumed_usd": 71.93, "credits_expiry": "2027-04-17", "projection": {"avg_daily_gross_usd": 1.8992, "days_until_exhaustion": 67.4, "projected_exhaustion_date": "2027-02-04", "days_until_expiry": 139, "binding_limit": "exhaustion", "credit_waste_if_expiry_binds_usd": null}}, "resource_count": 92, "resources_by_application": {"CloudFrugality-Rust": 4, "RealityChecker": 52, "Observability-Demo": 36}, "daily": [{"date": "2026-11-28", "application_name": "RealityChecker", "gross_usd": 2.022638, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.19, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005181, "Amazon DynamoDB": 1e-06, "Amazon EC2 Container Registry (ECR)": 0.004836, "Amazon Relational Database Service": 1.606727, "Amazon Simple Storage Service": 0.003072, "AmazonCloudWatch": 0.21282}, "applications": {"RealityChecker": 2.022638}, "change_details": null, "change_url": null}, {"date": "2026-11-27", "application_name": "RealityChecker", "gross_usd": 2.4403, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.13, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006225, "Amazon DynamoDB": 1e-06, "Amazon EC2 Container Registry (ECR)": 0.006109, "Amazon Relational Database Service": 1.995058, "Amazon Simple Storage Service": 0.002906, "AmazonCloudWatch": 0.3}, "applications": {"RealityChecker": 2.4403}, "change_details": null, "change_url": null}, {"date": "2026-11-26", "application_name": "RealityChecker", "gross_usd": 2.644552, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.46, "AWS Lambda": 1e-06, "Amazon Bedrock": 0.006218, "Amazon DynamoDB": 5e-06, "Amazon EC2 Container Registry (ECR)": 0.006109, "Amazon Relational Database Service": 1.873246, "Amazon Simple Storage Service": 0.003065, "AmazonCloudWatch": 0.295909}, "applications": {"RealityChecker": 2.644552}, "change_details": null, "change_url": null}, {"date": "2026-11-25", "application_name": "RealityChecker", "gross_usd": 2.56815, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.1, "AWS Lambda": 0.0, "AWS Secrets Manager": 5e-06, "Amazon Bedrock": 0.006198, "Amazon DynamoDB": 4e-06, "Amazon EC2 Container Registry (ECR)": 0.006109, "Amazon Relational Database Service": 2.173763, "Amazon Simple Storage Service": 0.003148, "AmazonCloudWatch": 0.278924}, "applications": {"RealityChecker": 2.56815}, "change_details": null, "change_url": null}, {"date": "2026-11-24", "application_name": "RealityChecker", "gross_usd": 1.565823, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.28, "AWS Lambda": 1e-06, "Amazon Bedrock": 0.006203, "Amazon DynamoDB": 3e-06, "Amazon EC2 Container Registry (ECR)": 0.006109, "Amazon Relational Database Service": 0.992051, "Amazon Simple Storage Service": 0.006874, "AmazonCloudWatch": 0.274583}, "applications": {"RealityChecker": 1.565823}, "change_details": "Lambda Cold-Start DB Init Resilience & VPC DNS Latency Fixes (Rust, .NET, Go)", "change_url": "https://github.com/sethusrinivasan/observability-demo/commit/1402858"}, {"date": "2026-11-23", "application_name": "RealityChecker", "gross_usd": 1.696224, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.05, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006231, "Amazon DynamoDB": 3e-06, "Amazon EC2 Container Registry (ECR)": 0.006109, "Amazon Relational Database Service": 1.351906, "Amazon Simple Storage Service": 0.00656, "AmazonCloudWatch": 0.275417}, "applications": {"RealityChecker": 1.696224}, "change_details": "Synthetic Canary 1-Min Verification Pulse & Health Metric Emission", "change_url": "https://github.com/sethusrinivasan/observability-demo/issues/52"}, {"date": "2026-11-22", "application_name": "RealityChecker", "gross_usd": 1.8992, "net_usd": 0.0, "currency": "USD", "services": {"Amazon Bedrock": 0.0062, "AmazonCloudWatch": 0.2729, "AWS Cost Explorer": 0.03, "Amazon Simple Storage Service": 0.0037, "Amazon Relational Database Service": 1.581, "Amazon EC2 Container Registry (ECR)": 0.0053}, "applications": {"RealityChecker": 1.487747}, "change_details": "TLA+ Formal Specifications, AI Post-Mortem Guardrails & Language Drift Fixes", "change_url": "https://github.com/sethusrinivasan/observability-demo/commit/82fd00d"}, {"date": "2026-11-21", "application_name": "RealityChecker", "gross_usd": 1.220628, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.03, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006212, "Amazon DynamoDB": 3e-06, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 0.904141, "Amazon Simple Storage Service": 0.002111, "AmazonCloudWatch": 0.274583}, "applications": {"RealityChecker": 1.220628}, "change_details": null, "change_url": null}, {"date": "2026-11-20", "application_name": "RealityChecker", "gross_usd": 1.430555, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.03, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006217, "Amazon DynamoDB": 1e-06, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 1.114104, "Amazon Simple Storage Service": 0.002072, "AmazonCloudWatch": 0.274583}, "applications": {"RealityChecker": 1.430555}, "change_details": null, "change_url": null}, {"date": "2026-11-19", "application_name": "RealityChecker", "gross_usd": 1.080512, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.03, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006207, "Amazon DynamoDB": 1e-06, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 0.762346, "Amazon Simple Storage Service": 0.00213, "AmazonCloudWatch": 0.27625}, "applications": {"RealityChecker": 1.080512}, "change_details": null, "change_url": null}, {"date": "2026-11-18", "application_name": "RealityChecker", "gross_usd": 1.285858, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.03, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006228, "Amazon DynamoDB": 3e-06, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 0.970222, "Amazon Simple Storage Service": 0.002078, "AmazonCloudWatch": 0.27375}, "applications": {"RealityChecker": 1.285858}, "change_details": null, "change_url": null}, {"date": "2026-11-17", "application_name": "RealityChecker", "gross_usd": 1.263456, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.03, "AWS Lambda": 0.0, "Amazon Bedrock": 0.006223, "Amazon DynamoDB": 3e-06, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 0.948608, "Amazon Simple Storage Service": 0.002129, "AmazonCloudWatch": 0.272917}, "applications": {"RealityChecker": 1.263456}, "change_details": null, "change_url": null}, {"date": "2026-11-16", "application_name": "RealityChecker", "gross_usd": 2.21565, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.12, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005744, "Amazon DynamoDB": 5.6e-05, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 1.794578, "Amazon Simple Storage Service": 0.00411, "AmazonCloudWatch": 0.287583}, "applications": {"RealityChecker": 2.21565}, "change_details": null, "change_url": null}, {"date": "2026-11-15", "application_name": "RealityChecker", "gross_usd": 1.957616, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.12, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005469, "Amazon DynamoDB": 0.00036, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 1.5022, "Amazon Simple Storage Service": 0.00351, "AmazonCloudWatch": 0.3225}, "applications": {"RealityChecker": 1.957616}, "change_details": null, "change_url": null}, {"date": "2026-11-14", "application_name": "RealityChecker", "gross_usd": 1.958238, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005369, "Amazon DynamoDB": 0.00036, "AmazonCloudWatch": 0.323333, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003519, "Amazon Relational Database Service": 1.502078, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.958238}, "change_details": null, "change_url": null}, {"date": "2026-11-13", "application_name": "RealityChecker", "gross_usd": 1.954311, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.00542, "Amazon DynamoDB": 0.00036, "AmazonCloudWatch": 0.321667, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.00352, "Amazon Relational Database Service": 1.499767, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.954311}, "change_details": null, "change_url": null}, {"date": "2026-11-12", "application_name": "RealityChecker", "gross_usd": 1.958748, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005813, "Amazon DynamoDB": 0.00036, "AmazonCloudWatch": 0.323333, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003616, "Amazon Relational Database Service": 1.502047, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.958748}, "change_details": null, "change_url": null}, {"date": "2026-11-11", "application_name": "RealityChecker", "gross_usd": 1.956541, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005616, "Amazon DynamoDB": 0.00036, "AmazonCloudWatch": 0.321667, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003536, "Amazon Relational Database Service": 1.501784, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.956541}, "change_details": null, "change_url": null}, {"date": "2026-11-10", "application_name": "RealityChecker", "gross_usd": 1.858757, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.12, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005717, "Amazon DynamoDB": 0.00036, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 1.49966, "Amazon Simple Storage Service": 0.00361, "AmazonCloudWatch": 0.225833}, "applications": {"RealityChecker": 1.858757}, "change_details": null, "change_url": null}, {"date": "2026-11-09", "application_name": "RealityChecker", "gross_usd": 1.635305, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005651, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.00359, "Amazon Relational Database Service": 1.502126, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.635305}, "change_details": null, "change_url": null}, {"date": "2026-11-08", "application_name": "RealityChecker", "gross_usd": 1.650989, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005501, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003551, "Amazon Relational Database Service": 1.518, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.650989}, "change_details": null, "change_url": null}, {"date": "2026-11-07", "application_name": "RealityChecker", "gross_usd": 1.70737, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005404, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003553, "Amazon Relational Database Service": 1.574475, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.70737}, "change_details": null, "change_url": null}, {"date": "2026-11-06", "application_name": "RealityChecker", "gross_usd": 1.63456, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005568, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003586, "Amazon Relational Database Service": 1.501469, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.63456}, "change_details": null, "change_url": null}, {"date": "2026-11-05", "application_name": "RealityChecker", "gross_usd": 1.63552, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005712, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003573, "Amazon Relational Database Service": 1.502297, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.63552}, "change_details": null, "change_url": null}, {"date": "2026-11-04", "application_name": "RealityChecker", "gross_usd": 1.633522, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005573, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003576, "Amazon Relational Database Service": 1.500434, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.633522}, "change_details": null, "change_url": null}, {"date": "2026-11-03", "application_name": "RealityChecker", "gross_usd": 1.63448, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005469, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003548, "Amazon Relational Database Service": 1.501524, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.63448}, "change_details": null, "change_url": null}, {"date": "2026-11-02", "application_name": "RealityChecker", "gross_usd": 1.689812, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005318, "Amazon DynamoDB": 0.00036, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003507, "Amazon Relational Database Service": 1.557049, "Amazon EC2 Container Registry (ECR)": 0.003577}, "applications": {"RealityChecker": 1.689812}, "change_details": null, "change_url": null}, {"date": "2026-11-01", "application_name": "RealityChecker", "gross_usd": 1.634748, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.12, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005517, "Amazon DynamoDB": 0.00036, "Amazon EC2 Container Registry (ECR)": 0.003577, "Amazon Relational Database Service": 1.501672, "Amazon Simple Storage Service": 0.003621}, "applications": {"RealityChecker": 1.634748}, "change_details": null, "change_url": null}, {"date": "2026-10-31", "application_name": "RealityChecker", "gross_usd": 1.948165, "net_usd": 0.0, "currency": "USD", "services": {"AWS Cost Explorer": 0.12, "AWS Lambda": 0.0, "Amazon Bedrock": 0.005454, "Amazon DynamoDB": 0.00036, "Amazon EC2 Container Registry (ECR)": 0.003462, "Amazon Relational Database Service": 1.501668, "Amazon Simple Storage Service": 0.00472, "AmazonCloudWatch": 0.3125}, "applications": {"RealityChecker": 1.948165}, "change_details": null, "change_url": null}, {"date": "2026-10-30", "application_name": "RealityChecker", "gross_usd": 1.944768, "net_usd": 0.0, "currency": "USD", "services": {"AWS Lambda": 0.0, "Amazon Bedrock": 0.005451, "Amazon DynamoDB": 0.00036, "AmazonCloudWatch": 0.312097, "AWS Cost Explorer": 0.12, "Amazon Simple Storage Service": 0.003573, "Amazon Relational Database Service": 1.499825, "Amazon EC2 Container Registry (ECR)": 0.003462}, "applications": {"RealityChecker": 1.944768}, "change_details": null, "change_url": null}], "gross_trend": [1.9448, 1.9482, 1.6347, 1.6898, 1.6345, 1.6335, 1.6355, 1.6346, 1.7074, 1.651, 1.6353, 1.8588, 1.9565, 1.9587, 1.9543, 1.9582, 1.9576, 2.2157, 1.2635, 1.2859, 1.0805, 1.4306, 1.2206, 1.8992, 1.6962, 1.5658, 2.5682, 2.6446, 2.4403, 2.0226], "top_applications": [{"application_name": "RealityChecker", "gross_usd": 53.3155, "net_usd": 0.0, "resource_count": 52, "percent": 99.2, "trend": [1.944768, 1.948165, 1.634748, 1.689812, 1.63448, 1.633522, 1.63552, 1.63456, 1.70737, 1.650989, 1.635305, 1.858757, 1.956541, 1.958748, 1.954311, 1.958238, 1.957616, 2.21565, 1.263456, 1.285858, 1.080512, 1.430555, 1.220628, 1.487747, 1.696224, 1.565823, 2.56815, 2.644552, 2.4403, 2.022638]}, {"application_name": "CloudFrugality-Rust", "gross_usd": 0.0, "net_usd": 0.0, "resource_count": 4, "percent": 0.0, "trend": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, {"application_name": "Observability-Demo", "gross_usd": 0.0, "net_usd": 0.0, "resource_count": 36, "percent": 0.0, "trend": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}], "top_services": [{"service": "Amazon Relational Database Service", "usd": 43.7358, "trend": [1.499825, 1.501668, 1.501672, 1.557049, 1.501524, 1.500434, 1.502297, 1.501469, 1.574475, 1.518, 1.502126, 1.49966, 1.501784, 1.502047, 1.499767, 1.502078, 1.5022, 1.794578, 0.948608, 0.970222, 0.762346, 1.114104, 0.904141, 1.581, 1.351906, 0.992051, 2.173763, 1.873246, 1.995058, 1.606727]}, {"service": "AmazonCloudWatch", "usd": 6.0331, "trend": [0.312097, 0.3125, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.225833, 0.321667, 0.323333, 0.321667, 0.323333, 0.3225, 0.287583, 0.272917, 0.27375, 0.27625, 0.274583, 0.274583, 0.2729, 0.275417, 0.274583, 0.278924, 0.295909, 0.3, 0.21282]}, {"service": "AWS Cost Explorer", "usd": 3.55, "trend": [0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.12, 0.03, 0.03, 0.03, 0.03, 0.03, 0.03, 0.05, 0.28, 0.1, 0.46, 0.13, 0.19]}, {"service": "Amazon Bedrock", "usd": 0.1733, "trend": [0.005451, 0.005454, 0.005517, 0.005318, 0.005469, 0.005573, 0.005712, 0.005568, 0.005404, 0.005501, 0.005651, 0.005717, 0.005616, 0.005813, 0.00542, 0.005369, 0.005469, 0.005744, 0.006223, 0.006228, 0.006207, 0.006217, 0.006212, 0.0062, 0.006231, 0.006203, 0.006198, 0.006218, 0.006225, 0.005181]}, {"service": "Amazon EC2 Container Registry (ECR)", "usd": 0.1227, "trend": [0.003462, 0.003462, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.003577, 0.0053, 0.006109, 0.006109, 0.006109, 0.006109, 0.006109, 0.004836]}, {"service": "Amazon Simple Storage Service", "usd": 0.1057, "trend": [0.003573, 0.00472, 0.003621, 0.003507, 0.003548, 0.003576, 0.003573, 0.003586, 0.003553, 0.003551, 0.00359, 0.00361, 0.003536, 0.003616, 0.00352, 0.003519, 0.00351, 0.00411, 0.002129, 0.002078, 0.00213, 0.002072, 0.002111, 0.0037, 0.00656, 0.006874, 0.003148, 0.003065, 0.002906, 0.003072]}, {"service": "Amazon DynamoDB", "usd": 0.0062, "trend": [0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 0.00036, 5.6e-05, 3e-06, 3e-06, 1e-06, 1e-06, 3e-06, 0.0, 3e-06, 3e-06, 4e-06, 5e-06, 1e-06, 1e-06]}, {"service": "AWS Secrets Manager", "usd": 0.0, "trend": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 5e-06, 0.0, 0.0, 0.0]}, {"service": "AWS Lambda", "usd": 0.0, "trend": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1e-06, 0.0, 1e-06, 0.0, 0.0]}], "latency_breakdown": {"total_ms": 408.2, "total_calls": 4, "cold_resume": false, "database_status": "Aurora Serverless v2 (Warm)", "services": [{"service": "DuckDB Serverless Analytics (CDC Replica)", "calls": 2, "total_ms": 407.0, "percent": 99.7, "operations": {"POST /api/query [CDC Read Replica Fallback]": 1, "Query resource_inventory count (CDC)": 1}, "sub_operations": [{"operation": "POST /api/query [CDC Read Replica Fallback]", "calls": 1, "total_ms": 210.8, "percent_of_service": 51.8}, {"operation": "Query resource_inventory count (CDC)", "calls": 1, "total_ms": 196.2, "percent_of_service": 48.2}]}, {"service": "AWS RDS", "calls": 2, "total_ms": 1.2, "percent": 0.3, "operations": {"rds:generate_db_auth_token": 2}, "sub_operations": [{"operation": "rds:generate_db_auth_token", "calls": 2, "total_ms": 1.2, "percent_of_service": 100.0}]}]}}
+{
+  "window_days": 30,
+  "days_recorded": 30,
+  "window_gross_usd": 53.727,
+  "window_net_usd": 0.0,
+  "currency": "USD",
+  "credit": {
+    "plan_type": "FREE",
+    "credits_granted_usd": 200.0,
+    "credits_remaining_usd": 128.065926,
+    "credits_consumed_usd": 71.93,
+    "credits_expiry": "2027-04-17",
+    "projection": {
+      "avg_daily_gross_usd": 1.8992,
+      "days_until_exhaustion": 67.4,
+      "projected_exhaustion_date": "2027-02-04",
+      "days_until_expiry": 139,
+      "binding_limit": "exhaustion",
+      "credit_waste_if_expiry_binds_usd": null
+    }
+  },
+  "resource_count": 92,
+  "resources_by_application": {
+    "CloudFrugality-Rust": 4,
+    "RealityChecker": 52,
+    "Observability-Demo": 36
+  },
+  "daily": [
+    {
+      "date": "2026-11-28",
+      "application_name": "RealityChecker",
+      "gross_usd": 2.022638,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.19,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005181,
+        "Amazon DynamoDB": 1e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.004836,
+        "Amazon Relational Database Service": 1.606727,
+        "Amazon Simple Storage Service": 0.003072,
+        "AmazonCloudWatch": 0.21282
+      },
+      "applications": {
+        "RealityChecker": 2.022638
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-27",
+      "application_name": "RealityChecker",
+      "gross_usd": 2.4403,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.13,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006225,
+        "Amazon DynamoDB": 1e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.006109,
+        "Amazon Relational Database Service": 1.995058,
+        "Amazon Simple Storage Service": 0.002906,
+        "AmazonCloudWatch": 0.3
+      },
+      "applications": {
+        "RealityChecker": 2.4403
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-26",
+      "application_name": "RealityChecker",
+      "gross_usd": 2.644552,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.46,
+        "AWS Lambda": 1e-06,
+        "Amazon Bedrock": 0.006218,
+        "Amazon DynamoDB": 5e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.006109,
+        "Amazon Relational Database Service": 1.873246,
+        "Amazon Simple Storage Service": 0.003065,
+        "AmazonCloudWatch": 0.295909
+      },
+      "applications": {
+        "RealityChecker": 2.644552
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-25",
+      "application_name": "RealityChecker",
+      "gross_usd": 2.56815,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.1,
+        "AWS Lambda": 0.0,
+        "AWS Secrets Manager": 5e-06,
+        "Amazon Bedrock": 0.006198,
+        "Amazon DynamoDB": 4e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.006109,
+        "Amazon Relational Database Service": 2.173763,
+        "Amazon Simple Storage Service": 0.003148,
+        "AmazonCloudWatch": 0.278924
+      },
+      "applications": {
+        "RealityChecker": 2.56815
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-24",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.565823,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.28,
+        "AWS Lambda": 1e-06,
+        "Amazon Bedrock": 0.006203,
+        "Amazon DynamoDB": 3e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.006109,
+        "Amazon Relational Database Service": 0.992051,
+        "Amazon Simple Storage Service": 0.006874,
+        "AmazonCloudWatch": 0.274583
+      },
+      "applications": {
+        "RealityChecker": 1.565823
+      },
+      "change_details": "Lambda Cold-Start DB Init Resilience & VPC DNS Latency Fixes (Rust, .NET, Go)",
+      "change_url": "https://github.com/sethusrinivasan/observability-demo/commit/1402858"
+    },
+    {
+      "date": "2026-11-23",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.696224,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.05,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006231,
+        "Amazon DynamoDB": 3e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.006109,
+        "Amazon Relational Database Service": 1.351906,
+        "Amazon Simple Storage Service": 0.00656,
+        "AmazonCloudWatch": 0.275417
+      },
+      "applications": {
+        "RealityChecker": 1.696224
+      },
+      "change_details": "Synthetic Canary 1-Min Verification Pulse & Health Metric Emission",
+      "change_url": "https://github.com/sethusrinivasan/observability-demo/issues/52"
+    },
+    {
+      "date": "2026-11-22",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.8992,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "Amazon Bedrock": 0.0062,
+        "AmazonCloudWatch": 0.2729,
+        "AWS Cost Explorer": 0.03,
+        "Amazon Simple Storage Service": 0.0037,
+        "Amazon Relational Database Service": 1.581,
+        "Amazon EC2 Container Registry (ECR)": 0.0053
+      },
+      "applications": {
+        "RealityChecker": 1.487747
+      },
+      "change_details": "TLA+ Formal Specifications, AI Post-Mortem Guardrails & Language Drift Fixes",
+      "change_url": "https://github.com/sethusrinivasan/observability-demo/commit/82fd00d"
+    },
+    {
+      "date": "2026-11-21",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.220628,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.03,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006212,
+        "Amazon DynamoDB": 3e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 0.904141,
+        "Amazon Simple Storage Service": 0.002111,
+        "AmazonCloudWatch": 0.274583
+      },
+      "applications": {
+        "RealityChecker": 1.220628
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-20",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.430555,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.03,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006217,
+        "Amazon DynamoDB": 1e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 1.114104,
+        "Amazon Simple Storage Service": 0.002072,
+        "AmazonCloudWatch": 0.274583
+      },
+      "applications": {
+        "RealityChecker": 1.430555
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-19",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.080512,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.03,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006207,
+        "Amazon DynamoDB": 1e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 0.762346,
+        "Amazon Simple Storage Service": 0.00213,
+        "AmazonCloudWatch": 0.27625
+      },
+      "applications": {
+        "RealityChecker": 1.080512
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-18",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.285858,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.03,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006228,
+        "Amazon DynamoDB": 3e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 0.970222,
+        "Amazon Simple Storage Service": 0.002078,
+        "AmazonCloudWatch": 0.27375
+      },
+      "applications": {
+        "RealityChecker": 1.285858
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-17",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.263456,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.03,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.006223,
+        "Amazon DynamoDB": 3e-06,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 0.948608,
+        "Amazon Simple Storage Service": 0.002129,
+        "AmazonCloudWatch": 0.272917
+      },
+      "applications": {
+        "RealityChecker": 1.263456
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-16",
+      "application_name": "RealityChecker",
+      "gross_usd": 2.21565,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.12,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005744,
+        "Amazon DynamoDB": 5.6e-05,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 1.794578,
+        "Amazon Simple Storage Service": 0.00411,
+        "AmazonCloudWatch": 0.287583
+      },
+      "applications": {
+        "RealityChecker": 2.21565
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-15",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.957616,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.12,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005469,
+        "Amazon DynamoDB": 0.00036,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 1.5022,
+        "Amazon Simple Storage Service": 0.00351,
+        "AmazonCloudWatch": 0.3225
+      },
+      "applications": {
+        "RealityChecker": 1.957616
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-14",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.958238,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005369,
+        "Amazon DynamoDB": 0.00036,
+        "AmazonCloudWatch": 0.323333,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003519,
+        "Amazon Relational Database Service": 1.502078,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.958238
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-13",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.954311,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.00542,
+        "Amazon DynamoDB": 0.00036,
+        "AmazonCloudWatch": 0.321667,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.00352,
+        "Amazon Relational Database Service": 1.499767,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.954311
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-12",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.958748,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005813,
+        "Amazon DynamoDB": 0.00036,
+        "AmazonCloudWatch": 0.323333,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003616,
+        "Amazon Relational Database Service": 1.502047,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.958748
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-11",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.956541,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005616,
+        "Amazon DynamoDB": 0.00036,
+        "AmazonCloudWatch": 0.321667,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003536,
+        "Amazon Relational Database Service": 1.501784,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.956541
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-10",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.858757,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.12,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005717,
+        "Amazon DynamoDB": 0.00036,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 1.49966,
+        "Amazon Simple Storage Service": 0.00361,
+        "AmazonCloudWatch": 0.225833
+      },
+      "applications": {
+        "RealityChecker": 1.858757
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-09",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.635305,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005651,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.00359,
+        "Amazon Relational Database Service": 1.502126,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.635305
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-08",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.650989,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005501,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003551,
+        "Amazon Relational Database Service": 1.518,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.650989
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-07",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.70737,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005404,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003553,
+        "Amazon Relational Database Service": 1.574475,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.70737
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-06",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.63456,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005568,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003586,
+        "Amazon Relational Database Service": 1.501469,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.63456
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-05",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.63552,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005712,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003573,
+        "Amazon Relational Database Service": 1.502297,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.63552
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-04",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.633522,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005573,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003576,
+        "Amazon Relational Database Service": 1.500434,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.633522
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-03",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.63448,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005469,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003548,
+        "Amazon Relational Database Service": 1.501524,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.63448
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-02",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.689812,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005318,
+        "Amazon DynamoDB": 0.00036,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003507,
+        "Amazon Relational Database Service": 1.557049,
+        "Amazon EC2 Container Registry (ECR)": 0.003577
+      },
+      "applications": {
+        "RealityChecker": 1.689812
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-11-01",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.634748,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.12,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005517,
+        "Amazon DynamoDB": 0.00036,
+        "Amazon EC2 Container Registry (ECR)": 0.003577,
+        "Amazon Relational Database Service": 1.501672,
+        "Amazon Simple Storage Service": 0.003621
+      },
+      "applications": {
+        "RealityChecker": 1.634748
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-10-31",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.948165,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Cost Explorer": 0.12,
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005454,
+        "Amazon DynamoDB": 0.00036,
+        "Amazon EC2 Container Registry (ECR)": 0.003462,
+        "Amazon Relational Database Service": 1.501668,
+        "Amazon Simple Storage Service": 0.00472,
+        "AmazonCloudWatch": 0.3125
+      },
+      "applications": {
+        "RealityChecker": 1.948165
+      },
+      "change_details": null,
+      "change_url": null
+    },
+    {
+      "date": "2026-10-30",
+      "application_name": "RealityChecker",
+      "gross_usd": 1.944768,
+      "net_usd": 0.0,
+      "currency": "USD",
+      "services": {
+        "AWS Lambda": 0.0,
+        "Amazon Bedrock": 0.005451,
+        "Amazon DynamoDB": 0.00036,
+        "AmazonCloudWatch": 0.312097,
+        "AWS Cost Explorer": 0.12,
+        "Amazon Simple Storage Service": 0.003573,
+        "Amazon Relational Database Service": 1.499825,
+        "Amazon EC2 Container Registry (ECR)": 0.003462
+      },
+      "applications": {
+        "RealityChecker": 1.944768
+      },
+      "change_details": null,
+      "change_url": null
+    }
+  ],
+  "gross_trend": [
+    1.9448,
+    1.9482,
+    1.6347,
+    1.6898,
+    1.6345,
+    1.6335,
+    1.6355,
+    1.6346,
+    1.7074,
+    1.651,
+    1.6353,
+    1.8588,
+    1.9565,
+    1.9587,
+    1.9543,
+    1.9582,
+    1.9576,
+    2.2157,
+    1.2635,
+    1.2859,
+    1.0805,
+    1.4306,
+    1.2206,
+    1.8992,
+    1.6962,
+    1.5658,
+    2.5682,
+    2.6446,
+    2.4403,
+    2.0226
+  ],
+  "top_applications": [
+    {
+      "application_name": "RealityChecker",
+      "gross_usd": 53.3155,
+      "net_usd": 0.0,
+      "resource_count": 52,
+      "percent": 99.2,
+      "trend": [
+        1.944768,
+        1.948165,
+        1.634748,
+        1.689812,
+        1.63448,
+        1.633522,
+        1.63552,
+        1.63456,
+        1.70737,
+        1.650989,
+        1.635305,
+        1.858757,
+        1.956541,
+        1.958748,
+        1.954311,
+        1.958238,
+        1.957616,
+        2.21565,
+        1.263456,
+        1.285858,
+        1.080512,
+        1.430555,
+        1.220628,
+        1.487747,
+        1.696224,
+        1.565823,
+        2.56815,
+        2.644552,
+        2.4403,
+        2.022638
+      ]
+    },
+    {
+      "application_name": "CloudFrugality-Rust",
+      "gross_usd": 0.0,
+      "net_usd": 0.0,
+      "resource_count": 4,
+      "percent": 0.0,
+      "trend": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "application_name": "Observability-Demo",
+      "gross_usd": 0.0,
+      "net_usd": 0.0,
+      "resource_count": 36,
+      "percent": 0.0,
+      "trend": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "top_services": [
+    {
+      "service": "Amazon Relational Database Service",
+      "usd": 43.7358,
+      "trend": [
+        1.499825,
+        1.501668,
+        1.501672,
+        1.557049,
+        1.501524,
+        1.500434,
+        1.502297,
+        1.501469,
+        1.574475,
+        1.518,
+        1.502126,
+        1.49966,
+        1.501784,
+        1.502047,
+        1.499767,
+        1.502078,
+        1.5022,
+        1.794578,
+        0.948608,
+        0.970222,
+        0.762346,
+        1.114104,
+        0.904141,
+        1.581,
+        1.351906,
+        0.992051,
+        2.173763,
+        1.873246,
+        1.995058,
+        1.606727
+      ]
+    },
+    {
+      "service": "AmazonCloudWatch",
+      "usd": 6.0331,
+      "trend": [
+        0.312097,
+        0.3125,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.225833,
+        0.321667,
+        0.323333,
+        0.321667,
+        0.323333,
+        0.3225,
+        0.287583,
+        0.272917,
+        0.27375,
+        0.27625,
+        0.274583,
+        0.274583,
+        0.2729,
+        0.275417,
+        0.274583,
+        0.278924,
+        0.295909,
+        0.3,
+        0.21282
+      ]
+    },
+    {
+      "service": "AWS Cost Explorer",
+      "usd": 3.55,
+      "trend": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        0.03,
+        0.05,
+        0.28,
+        0.1,
+        0.46,
+        0.13,
+        0.19
+      ]
+    },
+    {
+      "service": "Amazon Bedrock",
+      "usd": 0.1733,
+      "trend": [
+        0.005451,
+        0.005454,
+        0.005517,
+        0.005318,
+        0.005469,
+        0.005573,
+        0.005712,
+        0.005568,
+        0.005404,
+        0.005501,
+        0.005651,
+        0.005717,
+        0.005616,
+        0.005813,
+        0.00542,
+        0.005369,
+        0.005469,
+        0.005744,
+        0.006223,
+        0.006228,
+        0.006207,
+        0.006217,
+        0.006212,
+        0.0062,
+        0.006231,
+        0.006203,
+        0.006198,
+        0.006218,
+        0.006225,
+        0.005181
+      ]
+    },
+    {
+      "service": "Amazon EC2 Container Registry (ECR)",
+      "usd": 0.1227,
+      "trend": [
+        0.003462,
+        0.003462,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.003577,
+        0.0053,
+        0.006109,
+        0.006109,
+        0.006109,
+        0.006109,
+        0.006109,
+        0.004836
+      ]
+    },
+    {
+      "service": "Amazon Simple Storage Service",
+      "usd": 0.1057,
+      "trend": [
+        0.003573,
+        0.00472,
+        0.003621,
+        0.003507,
+        0.003548,
+        0.003576,
+        0.003573,
+        0.003586,
+        0.003553,
+        0.003551,
+        0.00359,
+        0.00361,
+        0.003536,
+        0.003616,
+        0.00352,
+        0.003519,
+        0.00351,
+        0.00411,
+        0.002129,
+        0.002078,
+        0.00213,
+        0.002072,
+        0.002111,
+        0.0037,
+        0.00656,
+        0.006874,
+        0.003148,
+        0.003065,
+        0.002906,
+        0.003072
+      ]
+    },
+    {
+      "service": "Amazon DynamoDB",
+      "usd": 0.0062,
+      "trend": [
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        0.00036,
+        5.6e-05,
+        3e-06,
+        3e-06,
+        1e-06,
+        1e-06,
+        3e-06,
+        0.0,
+        3e-06,
+        3e-06,
+        4e-06,
+        5e-06,
+        1e-06,
+        1e-06
+      ]
+    },
+    {
+      "service": "AWS Secrets Manager",
+      "usd": 0.0,
+      "trend": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5e-06,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "service": "AWS Lambda",
+      "usd": 0.0,
+      "trend": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1e-06,
+        0.0,
+        1e-06,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "latency_breakdown": {
+    "total_ms": 408.2,
+    "total_calls": 4,
+    "cold_resume": false,
+    "database_status": "Aurora Serverless v2 (Warm)",
+    "services": [
+      {
+        "service": "DuckDB Serverless Analytics (CDC Replica)",
+        "calls": 2,
+        "total_ms": 407.0,
+        "percent": 99.7,
+        "operations": {
+          "POST /api/query [CDC Read Replica Fallback]": 1,
+          "Query resource_inventory count (CDC)": 1
+        },
+        "sub_operations": [
+          {
+            "operation": "POST /api/query [CDC Read Replica Fallback]",
+            "calls": 1,
+            "total_ms": 210.8,
+            "percent_of_service": 51.8
+          },
+          {
+            "operation": "Query resource_inventory count (CDC)",
+            "calls": 1,
+            "total_ms": 196.2,
+            "percent_of_service": 48.2
+          }
+        ]
+      },
+      {
+        "service": "AWS RDS",
+        "calls": 2,
+        "total_ms": 1.2,
+        "percent": 0.3,
+        "operations": {
+          "rds:generate_db_auth_token": 2
+        },
+        "sub_operations": [
+          {
+            "operation": "rds:generate_db_auth_token",
+            "calls": 2,
+            "total_ms": 1.2,
+            "percent_of_service": 100.0
+          }
+        ]
+      }
+    ]
+  },
+  "inventory": [
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-python-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:dynamodb:us-east-2:596090776030:table/RealityCheckCdc-DuckDbSyncLockTable9BEA54FF-T3X1EZGVCM1Q",
+      "service": "dynamodb",
+      "resource_type": "table",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-collector",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": "2026-11-24T15:44:36.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:RealityCheckCostTracker-ExpressProviderLogGroupE2B56D7C-p1NJD7lKFrNb",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"ExpressProviderLogGroupE2B56D7C\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:RealityCheckCostTracker-CostWebLogGroupD6DC94B8-JMD8HzT8uvDm",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"CostWebLogGroupD6DC94B8\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::realitycheckcdc-duckdbanalyticsbucketa365d40e-yrct3yvfrilk",
+      "service": "s3",
+      "resource_type": "realitycheckcdc-duckdbanalyticsbucketa365d40e-yrct3yvfrilk",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"DuckDbAnalyticsBucketA365D40E\", \"aws-cdk:auto-delete-objects\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::observability-demo-telemetry-lake-596090776030-1",
+      "service": "s3",
+      "resource_type": "observability-demo-telemetry-lake-596090776030-1",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ArchivedFrom\": \"observability-demo-telemetry-lake-596090776030\", \"ArchiveIndex\": \"1\", \"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-node-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-go-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T07:44:33.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-canary",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCanary\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCanary/298406a0-caac-11f1-ac34-06ffce92b85f\", \"aws:cloudformation:logical-id\": \"CanaryFunctionD1692701\"}",
+      "created_at": "2026-10-20T22:26:52.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-cdc-reader",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcReaderFunctionF4DDA968\"}",
+      "created_at": "2026-11-16T03:36:29.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-cost-collector",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"CostCollectorFunction5BEC1EE4\"}",
+      "created_at": "2026-11-26T06:36:52.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:RealityCheckCdc-CdcSyncWorkerLogGroup3816A85E-HssSS8HEoK4W",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcSyncWorkerLogGroup3816A85E\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:rds:us-east-2:596090776030:cluster:reality-check-cost-tracker",
+      "service": "rds",
+      "resource_type": "cluster",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"Project\": \"RealityCheck\", \"ApplicationName\": \"RealityChecker\", \"DataClassification\": \"cost-metrics\", \"Component\": \"cost-tracker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheckObservability-LambdaDurationP99Alarm70A7991F-wjrG64HQV4sU",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckObservability\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5\", \"aws:cloudformation:logical-id\": \"LambdaDurationP99Alarm70A7991F\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-dotnet-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T02:41:43.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckCostTracker-ExpressClusterProviderBEAC-N2Prcei2jSW2",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"ExpressClusterProviderBEAC4E70\"}",
+      "created_at": "2026-11-16T03:35:31.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckWebDemo-IdleParkerFunction949EA3FD-iQ7B80jAIhfq",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"IdleParkerFunction949EA3FD\"}",
+      "created_at": "2026-10-20T22:10:42.455+0000"
+    },
+    {
+      "arn": "arn:aws:sns:us-east-2:596090776030:RealityCheckWebDemo-IdleShutdownTopic8227DF95-O89Fn3elzpFK",
+      "service": "sns",
+      "resource_type": "RealityCheckWebDemo-IdleShutdownTopic8227DF95-O89Fn3elzpFK",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"IdleShutdownTopic8227DF95\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-dotnet-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-go-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-rust-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-25T05:09:47.000+0000"
+    },
+    {
+      "arn": "arn:aws:ssm:us-east-2:596090776030:parameter/reality-check/web-demo/evidence-store",
+      "service": "ssm",
+      "resource_type": "parameter",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"Project\": \"RealityCheck\", \"ApplicationName\": \"RealityChecker\", \"Component\": \"web-demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-java-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-c-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-c-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:events:us-east-2:596090776030:rule/RealityCheckCanary-CanarySchedule553FAD28-FavQT2xRdF6M",
+      "service": "events",
+      "resource_type": "rule",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCanary\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCanary/298406a0-caac-11f1-ac34-06ffce92b85f\", \"aws:cloudformation:logical-id\": \"CanarySchedule553FAD28\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckWebDemo-CustomCDKBucketDeployment8693B-ZOxdOm2YPVJh",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"CustomCDKBucketDeployment8693BB64968944B69AAFB0CC9EB8756C81C01536\"}",
+      "created_at": "2026-10-20T22:10:38.866+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/reality-check-web-demo",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"WebDemoLogGroupE332B947\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-php-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-swift-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T07:56:13.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/cloud-frugality-web-rust",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality-Rust",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ApplicationName\": \"CloudFrugality-Rust\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\", \"Engine\": \"Rust\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-dotnet-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:RealityCheckCdc-CdcReaderLogGroup9D7BC3AB-1Mk2TFjKGRLc",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcReaderLogGroup9D7BC3AB\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-rust-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckCdc-CustomS3AutoDeleteObjectsCustomRes-OBnHE71fnVSn",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F\"}",
+      "created_at": "2026-11-16T03:36:26.000+0000"
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheckObservability-BedrockInvokeFailuresAlarmB176724B-8fVysT4XmLXr",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckObservability\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5\", \"aws:cloudformation:logical-id\": \"BedrockInvokeFailuresAlarmB176724B\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheck-CdcReplicationLag",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckObservability\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5\", \"aws:cloudformation:logical-id\": \"CdcReplicationLagAlarm4513D862\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:events:us-east-2:596090776030:rule/observability-canary-1min-pulse",
+      "service": "events",
+      "resource_type": "rule",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-web",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": "2026-11-24T15:44:53.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-canary-dashboard",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T08:48:15.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-web-demo",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"WebDemoFunctionE9A20A24\"}",
+      "created_at": "2026-10-20T22:32:16.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/cloud-frugality-collector",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::observability-demo-telemetry-lake-596090776030",
+      "service": "s3",
+      "resource_type": "observability-demo-telemetry-lake-596090776030",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:events:us-east-2:596090776030:rule/observability-collector-5min-flush",
+      "service": "events",
+      "resource_type": "rule",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:events:us-east-2:596090776030:rule/observability-audit-lake-daily-sync",
+      "service": "events",
+      "resource_type": "rule",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-java-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T08:13:02.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-python-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T07:49:44.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-c-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T02:29:47.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckCostTracker-ExpressClusterProviderFram-wqJsI2ln7mA6",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"ExpressClusterProviderFrameworkframeworkonEvent98F4BFF9\"}",
+      "created_at": "2026-11-16T03:35:40.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:RealityCheckCostTracker-CostCollectorLogGroup47DBD2D2-bp9oYDfDwAmN",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"CostCollectorLogGroup47DBD2D2\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/cloud-frugality-collector-rust",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality-Rust",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ApplicationName\": \"CloudFrugality-Rust\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\", \"Engine\": \"Rust\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::cloud-frugality-7a2cd1e8b354079e36f80e9389",
+      "service": "s3",
+      "resource_type": "cloud-frugality-7a2cd1e8b354079e36f80e9389",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheckWebDemo-IdleInvocationsAlarmA9B22DAE-cbMz5ezjPZBB",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"IdleInvocationsAlarmA9B22DAE\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-php-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T02:27:57.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/cloud-frugality-web",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheck-CanaryFailure",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckObservability\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5\", \"aws:cloudformation:logical-id\": \"CanaryFailureAlarm88DA87D9\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-canary",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-java-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-node-app",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-11-22T02:33:50.000+0000"
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-node-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheck-CDC-ReplicationLagHigh",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcReplicationLagHighAlarm8EEECCD8\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheckObservability-LambdaErrorsAlarm8ED74A7D-aG1oE1om9day",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckObservability\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckObservability/1c8f3ab0-ca4c-11f1-b61e-02f8a42cb4f5\", \"aws:cloudformation:logical-id\": \"LambdaErrorsAlarm8ED74A7D\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/cdk-hnb659fds-container-assets-596090776030-us-east-2",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Frugality",
+      "tags": "{\"aws:cloudformation:stack-name\": \"CDKToolkit\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/CDKToolkit/f6d46a70-ca4b-11f1-8860-0a76bc780d2d\", \"aws:cloudformation:logical-id\": \"ContainerAssetsRepository\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-go-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-cdc-sync-worker",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcSyncWorkerFunction3A374C20\"}",
+      "created_at": "2026-11-26T06:36:29.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:RealityCheckWebDemo-CustomS3AutoDeleteObjectsCusto-RMSbQLvWhCId",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"CustomS3AutoDeleteObjectsCustomResourceProviderHandler9D90184F\"}",
+      "created_at": "2026-10-20T22:10:37.729+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/RealityCheckWebDemo-IdleParkerFunction949EA3FD-iQ7B80jAIhfq",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"IdleParkerLogGroup3E7FA66C\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:rds:us-east-2:596090776030:cluster:cluster-djlu4zbvhz6hgqcztxr7ykdq7q",
+      "service": "rds",
+      "resource_type": "cluster",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"Project\": \"RealityCheck\", \"ApplicationName\": \"RealityChecker\", \"DataClassification\": \"cost-metrics\", \"Component\": \"cost-tracker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ssm:us-east-2:596090776030:parameter/cdk-bootstrap/hnb659fds/version",
+      "service": "ssm",
+      "resource_type": "parameter",
+      "region": "us-east-2",
+      "application_name": "Frugality",
+      "tags": "{\"aws:cloudformation:stack-name\": \"CDKToolkit\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/CDKToolkit/f6d46a70-ca4b-11f1-8860-0a76bc780d2d\", \"aws:cloudformation:logical-id\": \"CdkBootstrapVersion\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/CDKToolkit/f6d46a70-ca4b-11f1-8860-0a76bc780d2d",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "Frugality",
+      "tags": "{}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-rust-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:RealityCheck-CDC-FullReInitSpike",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCdc\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCdc/e8580fc0-cc3e-11f1-a77b-0a73f771d5a3\", \"aws:cloudformation:logical-id\": \"CdcFullReInitSpikeAlarmCEF2C47D\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-swift-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/custom-telemetry-receiver",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-collector-rust",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality-Rust",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ApplicationName\": \"CloudFrugality-Rust\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\", \"Engine\": \"Rust\"}",
+      "created_at": "2026-11-24T15:44:27.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:reality-check-cost-web",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCostTracker\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCostTracker/c605a6b0-cab0-11f1-afa4-0aace09778c1\", \"aws:cloudformation:logical-id\": \"CostWebFunction455FEC30\"}",
+      "created_at": "2026-11-26T06:11:57.000+0000"
+    },
+    {
+      "arn": "arn:aws:logs:us-east-2:596090776030:log-group:/aws/lambda/reality-check-canary",
+      "service": "logs",
+      "resource_type": "log-group",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckCanary\", \"ApplicationName\": \"RealityChecker\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCanary/298406a0-caac-11f1-ac34-06ffce92b85f\", \"aws:cloudformation:logical-id\": \"CanaryLogGroup456AEF49\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::cdk-hnb659fds-assets-596090776030-us-east-2",
+      "service": "s3",
+      "resource_type": "cdk-hnb659fds-assets-596090776030-us-east-2",
+      "region": "us-east-2",
+      "application_name": "Frugality",
+      "tags": "{\"aws:cloudformation:stack-name\": \"CDKToolkit\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/CDKToolkit/f6d46a70-ca4b-11f1-8860-0a76bc780d2d\", \"aws:cloudformation:logical-id\": \"StagingBucket\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:s3:::realitycheckwebdemo-databuckete3889a50-nhda3enymvud",
+      "service": "s3",
+      "resource_type": "realitycheckwebdemo-databuckete3889a50-nhda3enymvud",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"aws:cloudformation:stack-name\": \"RealityCheckWebDemo\", \"ApplicationName\": \"RealityChecker\", \"aws-cdk:cr-owned:ad12d78f\": \"true\", \"aws:cloudformation:stack-id\": \"arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckWebDemo/11844220-ca54-11f1-b8f0-0affda942e99\", \"aws:cloudformation:logical-id\": \"DataBucketE3889A50\", \"aws-cdk:auto-delete-objects\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:cloudwatch:us-east-2:596090776030:alarm:observability-swift-app-invocation-errors",
+      "service": "cloudwatch",
+      "resource_type": "alarm",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-python-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:events:us-east-2:596090776030:rule/twice-daily-collector-schedule-7f1eb0d",
+      "service": "events",
+      "resource_type": "rule",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:rds:us-east-2:596090776030:db:reality-check-cost-tracker-instance-1",
+      "service": "rds",
+      "resource_type": "db",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": "2026-10-18T05:01:14.589000+00:00"
+    },
+    {
+      "arn": "arn:aws:cloudformation:us-east-2:596090776030:stack/RealityCheckCanary/298406a0-caac-11f1-ac34-06ffce92b85f",
+      "service": "cloudformation",
+      "resource_type": "stack",
+      "region": "us-east-2",
+      "application_name": "RealityChecker",
+      "tags": "{\"ApplicationName\": \"RealityChecker\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:ecr:us-east-2:596090776030:repository/observability-php-app",
+      "service": "ecr",
+      "resource_type": "repository",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"ApplicationName\": \"Observability-Demo\"}",
+      "created_at": null
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:cloud-frugality-web-rust",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "CloudFrugality-Rust",
+      "tags": "{\"Project\": \"CloudFrugality\", \"ApplicationName\": \"CloudFrugality-Rust\", \"ManagedBy\": \"Pulumi\", \"Frugality\": \"true\", \"Engine\": \"Rust\"}",
+      "created_at": "2026-11-24T15:44:27.000+0000"
+    },
+    {
+      "arn": "arn:aws:lambda:us-east-2:596090776030:function:observability-telemetry-collector",
+      "service": "lambda",
+      "resource_type": "function",
+      "region": "us-east-2",
+      "application_name": "Observability-Demo",
+      "tags": "{\"Project\": \"Observability-Demo\", \"ApplicationName\": \"Observability-Demo\", \"ManagedBy\": \"Terraform\", \"Environment\": \"production\"}",
+      "created_at": "2026-10-29T01:32:31.000+0000"
+    }
+  ]
+}
